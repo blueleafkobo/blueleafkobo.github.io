@@ -31,3 +31,7 @@ blueleafkobo+support@gmail.com
 ## Article history
 
 Maintain [the article and guide date register](docs/article-register.md) when adding, revising or publishing editorial pages. It preserves date evidence for a future article or blog index.
+
+## Style guide
+
+Before building a new page, read [the site style guide](docs/style-guide.md). It's the single reference for header/footer nav, button and link styles, hero/background-image patterns, the CSS colour-token systems, and how new marketing images should be sourced through Wakaba Loom.
