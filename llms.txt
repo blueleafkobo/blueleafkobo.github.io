@@ -30,6 +30,8 @@ MadeGood, Touch-Up Mixer and BlueprintPlotter are free to start with one-time pu
 - [How to take better before-and-after job photos](https://blueleafkobo.com/guides/before-and-after-job-photos/): Practical framing, matching, organisation, and sharing guidance for clear job-photo comparisons with MadeGood.
 - [How to match a paint colour from a photo](https://blueleafkobo.com/guides/match-paint-colour-from-a-photo/): A careful sample, test, and adjust workflow for repair colour matching with Touch-Up Mixer.
 
+- [Colour catalogues for Touch-Up Mixer](https://blueleafkobo.com/touch-up-mixer/catalogues/): Unofficial .tumpalette downloads for Feast Watson Prooftint and Mohawk Blendal Sticks.
+
 ## Optional
 
 - [All apps](https://blueleafkobo.com/apps/)
