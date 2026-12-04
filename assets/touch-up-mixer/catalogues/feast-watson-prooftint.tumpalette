@@ -1,0 +1,97 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.feast-watson-prooftint",
+    "version": 1,
+    "name": "Feast Watson Prooftint (unofficial)",
+    "manufacturer": "Feast Watson",
+    "productLine": "Prooftint",
+    "description": "Unofficial. Not made or endorsed by Feast Watson. Approximate colours sampled from the Feast Watson Colour Inspiration Guide 2023, page 2 (neat on radiata pine, top coated with Feast Watson Clear Varnish), with grain lines excluded. Test on your own timber. Feast Watson and Prooftint are trade marks of their owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "alcoholStainOrDye",
+      "opacity": "transparent",
+      "modifiers": [
+        "alcoholThinner",
+        "clearVarnish"
+      ],
+      "notes": "Dilute with Prooftint Colour Reducer for lighter shades. Can be mixed with Feast Watson Clear Varnish. Test on matching timber first.",
+      "customName": "",
+      "ingredientUse": "concentratedColorants",
+      "compatibleThinnerName": "Prooftint Colour Reducer"
+    },
+    "source": {
+      "title": "Feast Watson Colour Inspiration Guide 2023",
+      "reference": "feast-watson-colour-inspiration-guide-2023.pdf, page 2",
+      "colourMethod": "sampledFromOnScreenSwatchGrainExcluded"
+    },
+    "colours": [
+      {
+        "id": "black",
+        "name": "Black",
+        "hex": "#201E19"
+      },
+      {
+        "id": "black-japan",
+        "name": "Black Japan",
+        "hex": "#312C2A"
+      },
+      {
+        "id": "brown-japan",
+        "name": "Brown Japan",
+        "hex": "#4F362B"
+      },
+      {
+        "id": "cedar",
+        "name": "Cedar",
+        "hex": "#BA6A3D"
+      },
+      {
+        "id": "elm",
+        "name": "Elm",
+        "hex": "#BD7A39"
+      },
+      {
+        "id": "golden-teak",
+        "name": "Golden Teak",
+        "hex": "#E39B2F"
+      },
+      {
+        "id": "jarrah",
+        "name": "Jarrah",
+        "hex": "#AF6133"
+      },
+      {
+        "id": "mahogany",
+        "name": "Mahogany",
+        "hex": "#9D3930"
+      },
+      {
+        "id": "maple",
+        "name": "Maple",
+        "hex": "#D28833"
+      },
+      {
+        "id": "oak",
+        "name": "Oak",
+        "hex": "#9D7340"
+      },
+      {
+        "id": "old-baltic",
+        "name": "Old Baltic",
+        "hex": "#DDAA66"
+      },
+      {
+        "id": "teak-brown",
+        "name": "Teak Brown",
+        "hex": "#AA7638"
+      },
+      {
+        "id": "walnut",
+        "name": "Walnut",
+        "hex": "#8F6443"
+      }
+    ]
+  }
+}
