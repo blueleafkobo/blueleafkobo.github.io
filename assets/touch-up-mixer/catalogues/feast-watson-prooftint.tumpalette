@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "catalogue": {
     "id": "com.blueleafkobo.catalogues.feast-watson-prooftint",
-    "version": 1,
+    "version": 2,
     "name": "Feast Watson Prooftint (unofficial)",
     "manufacturer": "Feast Watson",
     "productLine": "Prooftint",
-    "description": "Unofficial. Not made or endorsed by Feast Watson. Approximate colours sampled from the Feast Watson Colour Inspiration Guide 2023, page 2 (neat on radiata pine, top coated with Feast Watson Clear Varnish), with grain lines excluded. Test on your own timber. Feast Watson and Prooftint are trade marks of their owner.",
+    "description": "Unofficial, made for convenience. Not endorsed by the manufacturer. Colour accuracy is not guaranteed and results vary with light, surface and application. Test before use. Approximate colours sampled from the Feast Watson Colour Inspiration Guide 2023, page 2 (neat on radiata pine, top coated with Feast Watson Clear Varnish), with grain lines excluded. Feast Watson and Prooftint are trade marks of their owner.",
     "colourSpace": "sRGB",
     "mediumProfile": {
       "medium": "alcoholStainOrDye",

@@ -3,11 +3,11 @@
   "schemaVersion": 1,
   "catalogue": {
     "id": "com.blueleafkobo.catalogues.mohawk-blendal-m340-1203",
-    "version": 1,
+    "version": 2,
     "name": "Mohawk Blendal Sticks, 12 Pack #3 (unofficial)",
     "manufacturer": "Mohawk",
     "productLine": "Blendal Stick",
-    "description": "Assortment M340-1203. Unofficial. Not made or endorsed by Mohawk. Approximate screen colours sampled from printed-catalogue swatches. Test on your own surface. Mohawk and Blendal are trade marks of their owner.",
+    "description": "Unofficial, made for convenience. Not endorsed by the manufacturer. Colour accuracy is not guaranteed and results vary with light, surface and application. Test before use. Assortment M340-1203. Approximate screen colours sampled from printed-catalogue swatches. Mohawk and Blendal are trade marks of their owner.",
     "colourSpace": "sRGB",
     "mediumProfile": {
       "medium": "waxCrayonOrFillStick",
