@@ -1,0 +1,101 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.mohawk-blendal-m340-1200",
+    "version": 1,
+    "name": "Mohawk Blendal Sticks, 12 Pack #1 (unofficial)",
+    "manufacturer": "Mohawk",
+    "productLine": "Blendal Stick",
+    "description": "Assortment M340-1200. Unofficial. Not made or endorsed by Mohawk. Approximate screen colours sampled from printed-catalogue swatches. Test on your own surface. Mohawk and Blendal are trade marks of their owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "waxCrayonOrFillStick",
+      "opacity": "opaque",
+      "modifiers": [],
+      "notes": "Soft pigment sticks for adding or altering colour on raw or finished surfaces; colours can be blended together. A top coat is recommended.",
+      "customName": "",
+      "ingredientUse": "readyToUseColors",
+      "compatibleThinnerName": ""
+    },
+    "source": {
+      "title": "FinishWorks Product Catalog, 57th Edition (Mohawk Blendal Stick)",
+      "reference": "https://finishworks.com/resources/product-catalog",
+      "colourMethod": "sampledFromOnScreenSwatch"
+    },
+    "colours": [
+      {
+        "id": "m340-0000",
+        "code": "M340-0000",
+        "name": "Raw Sienna",
+        "hex": "#E9B869"
+      },
+      {
+        "id": "m340-0001",
+        "code": "M340-0001",
+        "name": "Ginger Brown",
+        "hex": "#CE955B"
+      },
+      {
+        "id": "m340-0002",
+        "code": "M340-0002",
+        "name": "Harvest Brown",
+        "hex": "#976D4B"
+      },
+      {
+        "id": "m340-0003",
+        "code": "M340-0003",
+        "name": "Burnt Umber",
+        "hex": "#916048"
+      },
+      {
+        "id": "m340-0004",
+        "code": "M340-0004",
+        "name": "Heritage Cherry",
+        "hex": "#8F4940"
+      },
+      {
+        "id": "m340-0005",
+        "code": "M340-0005",
+        "name": "Raw Umber",
+        "hex": "#5F5045"
+      },
+      {
+        "id": "m340-0006",
+        "code": "M340-0006",
+        "name": "True Brown",
+        "hex": "#624E42"
+      },
+      {
+        "id": "m340-0007",
+        "code": "M340-0007",
+        "name": "Burnt Sienna",
+        "hex": "#8F4D41"
+      },
+      {
+        "id": "m340-0008",
+        "code": "M340-0008",
+        "name": "Mahogany",
+        "hex": "#784942"
+      },
+      {
+        "id": "m340-0009",
+        "code": "M340-0009",
+        "name": "Cordovan",
+        "hex": "#6C4649"
+      },
+      {
+        "id": "m340-0010",
+        "code": "M340-0010",
+        "name": "Black",
+        "hex": "#2A3229"
+      },
+      {
+        "id": "m340-0011",
+        "code": "M340-0011",
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ]
+  }
+}

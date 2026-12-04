@@ -1,0 +1,101 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.mohawk-blendal-m340-1203",
+    "version": 1,
+    "name": "Mohawk Blendal Sticks, 12 Pack #3 (unofficial)",
+    "manufacturer": "Mohawk",
+    "productLine": "Blendal Stick",
+    "description": "Assortment M340-1203. Unofficial. Not made or endorsed by Mohawk. Approximate screen colours sampled from printed-catalogue swatches. Test on your own surface. Mohawk and Blendal are trade marks of their owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "waxCrayonOrFillStick",
+      "opacity": "opaque",
+      "modifiers": [],
+      "notes": "Soft pigment sticks for adding or altering colour on raw or finished surfaces; colours can be blended together. A top coat is recommended.",
+      "customName": "",
+      "ingredientUse": "readyToUseColors",
+      "compatibleThinnerName": ""
+    },
+    "source": {
+      "title": "FinishWorks Product Catalog, 57th Edition (Mohawk Blendal Stick)",
+      "reference": "https://finishworks.com/resources/product-catalog",
+      "colourMethod": "sampledFromOnScreenSwatch"
+    },
+    "colours": [
+      {
+        "id": "m340-0029",
+        "code": "M340-0029",
+        "name": "Moss Glaze",
+        "hex": "#4F5946"
+      },
+      {
+        "id": "m340-0030",
+        "code": "M340-0030",
+        "name": "Honey Spice",
+        "hex": "#ECBB71"
+      },
+      {
+        "id": "m340-0031",
+        "code": "M340-0031",
+        "name": "Toffee",
+        "hex": "#AD794B"
+      },
+      {
+        "id": "m340-0032",
+        "code": "M340-0032",
+        "name": "Irish Creme Glaze",
+        "hex": "#FEFDE2"
+      },
+      {
+        "id": "m340-0033",
+        "code": "M340-0033",
+        "name": "Antique White",
+        "hex": "#FCFCEE"
+      },
+      {
+        "id": "m340-0034",
+        "code": "M340-0034",
+        "name": "Red Brown Mahogany",
+        "hex": "#5F3C29"
+      },
+      {
+        "id": "m340-0035",
+        "code": "M340-0035",
+        "name": "Dark Walnut",
+        "hex": "#47382D"
+      },
+      {
+        "id": "m340-0036",
+        "code": "M340-0036",
+        "name": "Perfect Brown",
+        "hex": "#7A5B35"
+      },
+      {
+        "id": "m340-0037",
+        "code": "M340-0037",
+        "name": "Caramel",
+        "hex": "#D5792D"
+      },
+      {
+        "id": "m340-0038",
+        "code": "M340-0038",
+        "name": "Autumn Cherry",
+        "hex": "#702A25"
+      },
+      {
+        "id": "m340-0039",
+        "code": "M340-0039",
+        "name": "Cherry Glaze",
+        "hex": "#B44F23"
+      },
+      {
+        "id": "m340-0040",
+        "code": "M340-0040",
+        "name": "Mocha",
+        "hex": "#9B7642"
+      }
+    ]
+  }
+}

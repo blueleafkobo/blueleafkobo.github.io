@@ -1,0 +1,101 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.mohawk-blendal-m340-1202",
+    "version": 1,
+    "name": "Mohawk Blendal Sticks, 12 Pack #2 (unofficial)",
+    "manufacturer": "Mohawk",
+    "productLine": "Blendal Stick",
+    "description": "Assortment M340-1202. Unofficial. Not made or endorsed by Mohawk. Approximate screen colours sampled from printed-catalogue swatches. Test on your own surface. Mohawk and Blendal are trade marks of their owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "waxCrayonOrFillStick",
+      "opacity": "opaque",
+      "modifiers": [],
+      "notes": "Soft pigment sticks for adding or altering colour on raw or finished surfaces; colours can be blended together. A top coat is recommended.",
+      "customName": "",
+      "ingredientUse": "readyToUseColors",
+      "compatibleThinnerName": ""
+    },
+    "source": {
+      "title": "FinishWorks Product Catalog, 57th Edition (Mohawk Blendal Stick)",
+      "reference": "https://finishworks.com/resources/product-catalog",
+      "colourMethod": "sampledFromOnScreenSwatch"
+    },
+    "colours": [
+      {
+        "id": "m340-0012",
+        "code": "M340-0012",
+        "name": "Beige Tone",
+        "hex": "#FBE3BD"
+      },
+      {
+        "id": "m340-0013",
+        "code": "M340-0013",
+        "name": "Rock Maple",
+        "hex": "#DF7235"
+      },
+      {
+        "id": "m340-0015",
+        "code": "M340-0015",
+        "name": "Wheat",
+        "hex": "#EEC28F"
+      },
+      {
+        "id": "m340-0016",
+        "code": "M340-0016",
+        "name": "Cinnamon",
+        "hex": "#B98240"
+      },
+      {
+        "id": "m340-0017",
+        "code": "M340-0017",
+        "name": "Cayenne",
+        "hex": "#9A5740"
+      },
+      {
+        "id": "m340-0019",
+        "code": "M340-0019",
+        "name": "Natural Oak",
+        "hex": "#D5AA69"
+      },
+      {
+        "id": "m340-0020",
+        "code": "M340-0020",
+        "name": "Van Dyke Brown",
+        "hex": "#374339"
+      },
+      {
+        "id": "m340-0021",
+        "code": "M340-0021",
+        "name": "Honey Maple",
+        "hex": "#E2B05E"
+      },
+      {
+        "id": "m340-0023",
+        "code": "M340-0023",
+        "name": "Natural Maple",
+        "hex": "#C9AE7F"
+      },
+      {
+        "id": "m340-0024",
+        "code": "M340-0024",
+        "name": "Pale Gold",
+        "hex": "#C5B561"
+      },
+      {
+        "id": "m340-0027",
+        "code": "M340-0027",
+        "name": "Silver",
+        "hex": "#A2AFA6"
+      },
+      {
+        "id": "m340-0028",
+        "code": "M340-0028",
+        "name": "Rust",
+        "hex": "#7C342F"
+      }
+    ]
+  }
+}
