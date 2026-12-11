@@ -1,0 +1,89 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.timbermate-waxstix",
+    "version": 1,
+    "name": "Timbermate Waxstix (unofficial)",
+    "manufacturer": "Timbermate",
+    "productLine": "Waxstix",
+    "description": "Unofficial, made for convenience. Not endorsed by the manufacturer. Colour accuracy is not guaranteed and results vary with light, surface and application. Test before use. Approximate screen colours sampled from the catalogue's printed swatches (page 21), which the manufacturer marks as a guide only. The clear Natural stick is left out. Timbermate and Waxstix are trade marks of their owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "waxCrayonOrFillStick",
+      "opacity": "opaque",
+      "modifiers": [],
+      "notes": "Wax touch-up crayons, no beeswax. Rub over small scratches, or melt with a heated blade for deeper holes. Can be coated and stained.",
+      "customName": "",
+      "ingredientUse": "readyToUseColors",
+      "compatibleThinnerName": ""
+    },
+    "source": {
+      "title": "Timbermate Group Catalogue (March 2020), page 21",
+      "reference": "https://www.timbermate.com.au/catalogue/",
+      "colourMethod": "sampledFromOnScreenSwatch"
+    },
+    "colours": [
+      {
+        "id": "baltic-pine",
+        "name": "Baltic Pine",
+        "hex": "#99671E"
+      },
+      {
+        "id": "cedar",
+        "name": "Cedar",
+        "hex": "#552D21"
+      },
+      {
+        "id": "ebony",
+        "name": "Ebony",
+        "hex": "#1A1819"
+      },
+      {
+        "id": "mahogany",
+        "name": "Mahogany",
+        "hex": "#6B3324"
+      },
+      {
+        "id": "maple",
+        "name": "Maple",
+        "hex": "#7D432F"
+      },
+      {
+        "id": "jarrah",
+        "name": "Jarrah",
+        "hex": "#634137"
+      },
+      {
+        "id": "pine",
+        "name": "Pine",
+        "hex": "#C4A475"
+      },
+      {
+        "id": "rosewood",
+        "name": "Rosewood",
+        "hex": "#752E18"
+      },
+      {
+        "id": "tas-oak",
+        "name": "Tas Oak",
+        "hex": "#814B1F"
+      },
+      {
+        "id": "teak",
+        "name": "Teak",
+        "hex": "#704D23"
+      },
+      {
+        "id": "walnut",
+        "name": "Walnut",
+        "hex": "#432C1C"
+      },
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#FFFFFF"
+      }
+    ]
+  }
+}

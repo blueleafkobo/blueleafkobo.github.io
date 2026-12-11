@@ -1,0 +1,101 @@
+{
+  "formatIdentifier": "com.blueleafkobo.touchupmixer.palette-catalogue",
+  "schemaVersion": 1,
+  "catalogue": {
+    "id": "com.blueleafkobo.catalogues.timbermate-woodfiller",
+    "version": 1,
+    "name": "Timbermate Woodfiller (unofficial)",
+    "manufacturer": "Timbermate",
+    "productLine": "Woodfiller",
+    "description": "Unofficial, made for convenience. Not endorsed by the manufacturer. Colour accuracy is not guaranteed and results vary with light, surface and application. Test before use. Approximate screen colours sampled from the catalogue's printed swatches (page 4), which the manufacturer marks as a guide only. Timbermate is a trade mark of its owner.",
+    "colourSpace": "sRGB",
+    "mediumProfile": {
+      "medium": "puttyOrFiller",
+      "opacity": "fillerBody",
+      "modifiers": [
+        "waterOrAcrylicThinner"
+      ],
+      "notes": "Water-based interior wood filler. Colours can be mixed together; Natural is the tint base. Thin slightly with water. Test on matching timber first.",
+      "customName": "",
+      "ingredientUse": "readyToUseColors",
+      "compatibleThinnerName": "Water"
+    },
+    "source": {
+      "title": "Timbermate Group Catalogue (March 2020), page 4",
+      "reference": "https://www.timbermate.com.au/catalogue/",
+      "colourMethod": "sampledFromOnScreenSwatch"
+    },
+    "colours": [
+      {
+        "id": "brush-box",
+        "name": "Brush Box",
+        "hex": "#9A5C1F"
+      },
+      {
+        "id": "hardwood-ash-tassie-oak",
+        "name": "Hardwood (Ash/Tassie Oak)",
+        "hex": "#A27556"
+      },
+      {
+        "id": "maple",
+        "name": "Maple",
+        "hex": "#CA8E83"
+      },
+      {
+        "id": "pine",
+        "name": "Pine",
+        "hex": "#EDD3AE"
+      },
+      {
+        "id": "walnut",
+        "name": "Walnut",
+        "hex": "#452A1F"
+      },
+      {
+        "id": "cedar-blackwood",
+        "name": "Cedar (Blackwood)",
+        "hex": "#AE6834"
+      },
+      {
+        "id": "jarrah",
+        "name": "Jarrah",
+        "hex": "#62362B"
+      },
+      {
+        "id": "natural-tint-base",
+        "name": "Natural (Tint Base)",
+        "hex": "#F3EDE1"
+      },
+      {
+        "id": "rimu-baltic-pine-oregon",
+        "name": "Rimu (Baltic Pine/Oregon)",
+        "hex": "#DBA358"
+      },
+      {
+        "id": "white",
+        "name": "White",
+        "hex": "#FFFFFF"
+      },
+      {
+        "id": "ebony",
+        "name": "Ebony",
+        "hex": "#171C1F"
+      },
+      {
+        "id": "mahogany-meranti",
+        "name": "Mahogany (Meranti)",
+        "hex": "#AD654D"
+      },
+      {
+        "id": "oak",
+        "name": "Oak",
+        "hex": "#FFEEA8"
+      },
+      {
+        "id": "teak-cypress",
+        "name": "Teak (Cypress)",
+        "hex": "#A36B30"
+      }
+    ]
+  }
+}
