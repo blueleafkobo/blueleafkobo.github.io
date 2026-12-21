@@ -1,6 +1,6 @@
 # Blue Leaf Kobo
 
-> Blue Leaf Kobo makes practical apps for repairers, makers and careful DIYers. MadeGood and Touch-Up Mixer are available for iPhone. BlueprintPlotter, for turning STL models into blueprint artwork, is available for Mac.
+> Blue Leaf Kobo is the business of an antique furniture repair technician, who also does work for antique shops and builds theatre sets. It also makes practical apps for repairers, makers and careful DIYers. MadeGood and Touch-Up Mixer are available for iPhone. BlueprintPlotter, for turning STL models into blueprint artwork, is available for Mac.
 
 MadeGood, Touch-Up Mixer and BlueprintPlotter are free to start with one-time purchases to unlock more. App privacy statements do not describe website analytics.
 
@@ -31,6 +31,15 @@ MadeGood, Touch-Up Mixer and BlueprintPlotter are free to start with one-time pu
 - [How to match a paint colour from a photo](https://blueleafkobo.com/guides/match-paint-colour-from-a-photo/): A careful sample, test, and adjust workflow for repair colour matching with Touch-Up Mixer.
 
 - [Colour catalogues for Touch-Up Mixer](https://blueleafkobo.com/touch-up-mixer/catalogues/): Unofficial .tumpalette downloads for Feast Watson Prooftint and Mohawk Blendal Sticks.
+
+## Workshop: services and personal projects
+
+- [Services](https://blueleafkobo.com/services/): Furniture repair and restoration in Sydney, Australia, work for antique shops and theatre set building.
+- [Personal projects](https://blueleafkobo.com/projects/): Short posts about personal builds, separate from services.
+- [Chairs and stools](https://blueleafkobo.com/projects/chairs-and-stools/): Handmade timber stools, benches and chairs, many from repurposed timber. Personal woodworking by Blue Leaf Kobo in Sydney.
+- [Bowls and plates](https://blueleafkobo.com/projects/bowls-and-plates/): Wood turned bowls, plates and lidded canisters, with video from the lathe. Personal woodworking by Blue Leaf Kobo in Sydney.
+- [Carved pieces](https://blueleafkobo.com/projects/carved-pieces/): Hand carved timber spoons, chopsticks and small figurines, including a tiny rooster. Personal woodworking by Blue Leaf Kobo.
+- [Larger pieces](https://blueleafkobo.com/projects/larger-pieces/): Timber shelves, a firewood rack, storage and other larger pieces. Personal woodworking by Blue Leaf Kobo in Sydney.
 
 ## Optional
 

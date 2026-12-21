@@ -36,7 +36,9 @@ Every page starts (inside `<main>`, or as the first child of the hero section �
 
 Rules:
 
-- **Always link "Blue Leaf Kobo" first**, pointing at the site root.
+- **The workshop and the apps are two separate sites.** The site root, `services/` and `projects/` (a front page plus one page per theme) are the workshop; app, guide, support and privacy pages belong to the apps.
+- **Workshop pages share one menu** (`.site-nav.workshop-nav`): Blue Leaf Kobo, Services, Personal projects, Apps, with the current page marked `aria-current="page"`. This overrides the "omit the current section" rule below. Services and Personal projects end with a `.journey-next` link: Services → Personal projects → Apps.
+- **On app pages link "Blue Leaf Kobo Apps" first**, pointing at `apps/`. The apps hub footer carries the only link back to the workshop.
 - **Omit whichever section the current page belongs to.** A page always shows the *other* three of {product name / All apps, User guide, Support, Privacy} — never five links, never a link to itself. Check any existing page of the same type for the exact set.
 - **Style it once, in `styles.css`.** The base `.site-nav` rule (alignment, gap, the first link pushed left via `:first-child { margin-right: auto }`) is shared and unscoped — don't redeclare it per page or per product.
 - **Full-bleed photo hero exception:** a page using `.product-hero` (Touch-Up Mixer's dark, edge-to-edge image hero) can't use the plain inline nav — plain text doesn't reliably read against a photo. Use the `.product-hero .site-nav` overlay variant instead: a translucent, blurred dark bar positioned over the top of the hero, with white link text. If a future product adds another full-bleed photo hero, copy this variant rather than the plain one.
@@ -73,6 +75,10 @@ Unlike the header, the footer nav **does** link to the current page (it's a site
 | Plain inline text link | Body copy links | Global `a { color: var(--accent) }` — no class needed |
 
 **Adding a page to an existing scope never needs a new button style.** Adding a genuinely new scope (a sixth page type) means adding one small recolour block (`.new-scope .button-link { … }`), not touching `.button-link`'s base rule.
+
+## Analytics and the cookie notice
+
+Never add the Google tag to a page directly. Load `scripts/consent.js` with `defer` in `<head>`: it loads Google Analytics only after the visitor accepts, and adds a "Cookie settings" button to the footer. BlueprintPlotter pages load no analytics and must stay that way (their privacy page says so).
 
 ## Background images / hero patterns
 

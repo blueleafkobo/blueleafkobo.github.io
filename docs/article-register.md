@@ -16,6 +16,12 @@ Treat the first git addition and last commit only as repository-history evidence
 | [How to match a paint colour from a photo](../guides/match-paint-colour-from-a-photo/index.html) | Practical article | 2026-07-30 (`71321b0`) | 2026-08-18 (`8b24df4`) | Unknown |
 | [Touch-Up Mixer user guide](../guides/touch-up-mixer/index.html) | Product manual | 2026-08-25 (`ae9dffb`) | 2026-09-08 (`90e644a`) | Unknown |
 | [Why I Built Touch-Up Mixer: Colour Matching for Furniture Repairs](../touch-up-mixer/why-i-built-it/index.html) | Personal story | 2026-09-13 (website draft) | 2026-09-13 (publication revision) | 2026-09-13 (verified live) |
+| [Services](../services/index.html) | Workshop page | 2026-12-17  | 2026-12-21 publish | Published |
+| [Personal projects](../projects/index.html) | Project posts | 2026-12-17  | 2026-12-21 publish | Published |
+| [Chairs and stools](../projects/chairs-and-stools/index.html) | Project gallery | 2026-12-21  | 2026-12-21 publish | Published |
+| [Bowls and plates](../projects/bowls-and-plates/index.html) | Project gallery | 2026-12-21  | 2026-12-21 publish | Published |
+| [Carved pieces](../projects/carved-pieces/index.html) | Project gallery | 2026-12-21  | 2026-12-21 publish | Published |
+| [Larger pieces](../projects/larger-pieces/index.html) | Project gallery | 2026-12-21  | 2026-12-21 publish | Published |
 
 ## Current local revisions
 
