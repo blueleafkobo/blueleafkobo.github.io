@@ -18,5 +18,8 @@ Owner-supplied on 21 December 2026 from `Downloads/photos/Workshop Repairs`. Cop
 | wooden-chair.jpg | GEP_0546.JPG |
 | band-springs.jpg | IMG_8558.jpeg |
 | chair-repair.mp4, chair-repair-poster.jpg | IMG_8392.MOV (sound and metadata removed) |
+| home-hero.mp4, home-hero-poster.jpg | Downloads/video/Timeline 1.mov, three close-up portions (sound and metadata removed); added 2026-12-22, publication approved by the owner |
+| table-before.jpg, table-after.jpg | Downloads/video/photos/Job66_Reassemble-Table_03 (cropped, metadata removed); added 2026-12-22, publication approved by the owner |
+| chair-full.jpg | Downloads/video/photos/GEP_0577.JPG (cropped, metadata removed); added 2026-12-22, publication approved by the owner |
 
 Publication approval: approved by the owner, 2026-12-21.

@@ -20,7 +20,7 @@
     <meta name="twitter:image" content="https://blueleafkobo.com/assets/site-icon.png">
     <link rel="icon" href="assets/site-icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="assets/site-icon.png">
-    <link rel="stylesheet" href="styles.css?v=home-1">
+    <link rel="stylesheet" href="styles.css?v=home-10">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -51,37 +51,49 @@
             <a href="projects/">Personal projects</a>
             <a href="apps/">Apps</a>
         </nav>
-        <header class="home-hero">
-            <p class="eyebrow">Repair, make, reuse</p>
-            <h1>Keeping good things in use</h1>
-            <p class="lede">I’m passionate about keeping things out of landfill, and about helping others do the same.</p>
-        </header>
+        <section class="photo-band photo-hero home-banner"><video muted loop playsinline preload="metadata" poster="assets/workshop/home-hero-poster.jpg" aria-hidden="true"><source src="assets/workshop/home-hero.mp4" type="video/mp4"></video><button type="button" class="video-toggle" aria-label="Play background video">▶</button><div class="photo-band-text"><p class="eyebrow">Repair, make, reuse</p><h1>Keeping good things in use</h1><p>I’m passionate about keeping things out of landfill, and about helping others do the same.</p><a class="banner-cta" href="services/">See the repairs</a></div></section>
 
-        <section class="services-feature" aria-labelledby="workshop-title">
-            <img src="assets/workshop/pine-cabinet.jpg" width="1120" height="1400" alt="An upcycled tall pine cabinet with a wire-mesh door">
+        <div class="home-tiles">
+          <a class="home-tile home-tile-main" href="services/">
+            <picture><img src="assets/workshop/chair-full.jpg" width="900" height="1385" alt="Timber chair with turned legs and a decorated seat" loading="lazy"></picture>
             <div>
-                <p class="eyebrow">Services · Sydney, Australia</p>
-                <h2 id="workshop-title">Repair and restoration</h2>
-                <p>I repair and restore antique furniture, from loose joints and broken legs to decorative parts and scratches, along with porcelain, marble tops, glass and mirrors. Every repair keeps a piece in use.</p>
-                <p>Most of my work is done on site, at clients’ locations in the Sydney area. I also do specific work for antique shops, and I build sets for a local theatre.</p>
-                <a class="workshop-feature-link" href="services/">See the work <span aria-hidden="true">→</span></a>
+              <p class="eyebrow">Services · Sydney</p>
+              <h2>Repair and restoration</h2>
+              <p>From loose joints and broken legs to scratches, porcelain and marble, mostly on site in the Sydney area.</p>
             </div>
-        </section>
-
-        <div class="home-pair">
-            <section aria-labelledby="home-projects-title">
-                <p class="eyebrow">Personal projects</p>
-                <h2 id="home-projects-title">Timber given another life</h2>
-                <p>I make chairs and stools, turned bowls and plates, carved pieces and larger furniture, often from repurposed timber.</p>
-                <a class="workshop-feature-link" href="projects/">See the projects <span aria-hidden="true">→</span></a>
-            </section>
-            <section aria-labelledby="home-apps-title">
-                <p class="eyebrow">Apps</p>
-                <h2 id="home-apps-title">Tools to help you do it too</h2>
-                <p>Touch-Up Mixer helps you plan colour matches for repairs and MadeGood keeps your before and after photos together. BlueprintPlotter turns your 3D designs into blueprint artwork.</p>
-                <a class="workshop-feature-link" href="apps/">See the apps <span aria-hidden="true">→</span></a>
-            </section>
+          </a>
+          <a class="home-tile" href="projects/">
+            <picture><img src="assets/projects/bowl-set.jpg" alt="Turned timber bowls and cups" loading="lazy"></picture>
+            <div>
+              <p class="eyebrow">Personal projects</p>
+              <h2>Timber given another life</h2>
+              <p>Stools, turned bowls, carved pieces and larger furniture.</p>
+            </div>
+          </a>
+          <a class="home-tile" href="apps/">
+            <picture><span class="app-icons"><img src="assets/touch-up-mixer/app-icon.png" alt=""><img src="assets/madegood/app-icon.png" alt=""><img src="assets/blueprint-plotter/app-icon.png" alt=""></span></picture>
+            <div>
+              <p class="eyebrow">Apps</p>
+              <h2>Tools to help you do it too</h2>
+              <p>Colour matching, before and after photos, and blueprint artwork.</p>
+            </div>
+          </a>
         </div>
+
+        <section class="home-compare" aria-labelledby="compare-title">
+            <h2 id="compare-title">A table, back together</h2>
+            <div class="home-compare-figures">
+                <figure>
+                    <img src="assets/workshop/table-before.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="A table in pieces: the wrapped top beside its carved base">
+                    <figcaption>Before</figcaption>
+                </figure>
+                <figure>
+                    <img src="assets/workshop/table-after.jpg" width="1000" height="1250" loading="lazy" decoding="async" alt="The same table reassembled, its polished top on the carved base">
+                    <figcaption>After</figcaption>
+                </figure>
+            </div>
+            <a class="workshop-feature-link" href="services/">See more repairs <span aria-hidden="true">→</span></a>
+        </section>
 
         <section class="home-follow" aria-labelledby="follow-title">
             <div>
@@ -121,5 +133,6 @@
             <p>Copyright Blue Leaf Kobo. All rights reserved.</p>
         </footer>
     </main>
+    <script src="scripts/hero-video.js?v=2" defer></script>
 </body>
 </html>
