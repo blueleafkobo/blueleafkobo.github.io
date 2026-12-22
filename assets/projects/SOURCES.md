@@ -27,7 +27,6 @@ Web copies of the owner’s own photos and videos, metadata removed. Originals a
 | canisters.jpg | Turned items/8AD1261A-F481-42E1-8642-BDA95001752E.jpg |
 | plate-underside.jpg | Turned items/DSC_2148.JPG |
 | plate.jpg | Turned items/DSC_2156.JPG |
-| canister-open.jpg | Turned items/IMG_6586.jpeg |
 | rack-roof.jpg | Larger pieces/GEP_8651.JPG |
 | rack.jpg | Larger pieces/GEP_8652.JPG |
 | rack-corner.jpg | Larger pieces/GEP_8655.JPG |
@@ -41,5 +40,8 @@ Web copies of the owner’s own photos and videos, metadata removed. Originals a
 | carving.mp4, carving-poster.jpg | Carvings/Part III short.mp4 (trimmed, sound removed) |
 | rooster.mp4, rooster-poster.jpg | Carvings/Rooster Short.mp4 (trimmed, sound removed) |
 | plate-turned.mp4, plate-turned-poster.jpg | Turned items/Turned Plate Short.mov (trimmed, sound removed) |
+| bowl-set.jpg | Turned items/DSC_1879.JPG |
+| bowl-set-above.jpg | Turned items/DSC_1884.JPG |
+| corner-shelves.jpg | Larger pieces/DSC_1873.JPG |
 
 Publication approval: approved by the owner, 2026-12-21.

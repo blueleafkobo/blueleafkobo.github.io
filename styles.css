@@ -2290,3 +2290,192 @@ body.workshop-page {
 .project-theme .piece-title {
     margin: 36px 0 0;
 }
+
+/* Home link with the leaf logo, shared by every page's menu */
+.site-nav .nav-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.product-hero .site-nav .nav-home img {
+    filter: brightness(1.8);
+}
+
+/* One layout for every page: same column width, menu position and page title.
+   Kept at the end so it wins over the older per-page rules above. */
+:root {
+    --page-width: 900px;
+}
+
+body:not(.guide-page):not(.product-page):not(.madegood-page) main {
+    width: min(var(--page-width), calc(100% - 40px));
+    padding-top: 0;
+}
+
+body main > .site-nav,
+body.bp main > .site-nav,
+body.madegood-page main > .site-nav {
+    width: min(var(--page-width), calc(100vw - 40px));
+    margin: 0 auto 36px;
+    padding: 28px 0 0;
+}
+
+body .product-hero .site-nav {
+    top: 18px;
+    width: min(calc(var(--page-width) + 34px), calc(100% - 6px));
+    margin: 0;
+    padding: 10px 16px;
+}
+
+body .product-hero-copy,
+body .madegood-hero,
+body .madegood-page main > section:not(.madegood-hero),
+body .madegood-page footer {
+    width: min(var(--page-width), calc(100% - 40px));
+}
+
+body main h1,
+body .photo-band .photo-band-text h1,
+body .product-hero-copy h1,
+body .madegood-hero-copy h1,
+body .guide-hero h1,
+body.bp main h1 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: clamp(2.3rem, 6vw, 3.75rem);
+    line-height: 1.08;
+    letter-spacing: -0.03em;
+}
+
+html body.bp main h1 {
+    font-size: clamp(2.3rem, 6vw, 3.75rem) !important;
+}
+
+/* One type scale for every page: intro, headings, body text and title position */
+body main .lede,
+body main .guide-lede {
+    max-width: 640px;
+    margin: 18px 0 0;
+    font-size: 1.2rem;
+    line-height: 1.55;
+}
+
+body main .guide-hero,
+body main .apps-header {
+    padding-top: 24px;
+}
+
+body main h2,
+body.guide-page main .guide-content h2,
+body.bp main h2 {
+    font-size: 1.75rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+body main .photo-band .photo-band-text h1 {
+    font-size: clamp(2.3rem, 6vw, 3.75rem);
+}
+
+body main .guide-content p,
+body main .guide-content li,
+body.product-page main p,
+body.madegood-page main p:not(.eyebrow) {
+    font-size: 1.02rem;
+}
+
+body main .eyebrow,
+body main .app-status,
+body main .kicker {
+    font-size: 0.8rem;
+}
+
+/* Section headings match too, including the larger product-page ones. App cards keep their own size. */
+html body main h2 {
+    font-size: 1.75rem !important;
+}
+
+html body main .app-listing h2 {
+    font-size: 1.6rem !important;
+}
+
+html body main .photo-band h2 {
+    font-size: clamp(2rem, 5vw, 3.2rem) !important;
+}
+
+/* Deviate only for a reason (app brand colours, text laid over photos).
+   Everything else shares one background, text colour, typeface and footer. */
+html body.guide-page,
+html body.product-page,
+html body.madegood-page {
+    --product-bg: var(--bg);
+    --product-text: var(--text);
+    --product-muted: var(--muted);
+    --product-line: var(--line);
+    background: var(--bg);
+    color: var(--text);
+}
+
+html body main .photo-band .photo-band-text p,
+html body main .photo-band h2,
+html body main .theme-tiles span {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+html body main .photo-band .photo-band-text .eyebrow {
+    font-size: 0.8rem;
+}
+
+html body main .app-listing h2 {
+    font-size: 1.75rem !important;
+}
+
+html body main footer,
+html body footer.product-footer {
+    width: min(var(--page-width), 100%);
+    margin: 48px auto 0;
+    padding: 24px 0 40px;
+    border: 0;
+    border-top: 1px solid var(--line);
+}
+
+html body.guide-page main footer,
+html body.product-page main footer,
+html body.madegood-page main footer {
+    width: min(var(--page-width), calc(100% - 40px));
+}
+
+/* Product hero intros use the same intro size as every other page */
+html body.madegood-page main .madegood-hero-copy > p:not(.eyebrow),
+html body.product-page main .product-hero-copy > p:not(.eyebrow) {
+    font-size: 1.2rem;
+}
+
+/* Home page: title sits where it does on other pages; projects and apps get equal space */
+html body main .home-hero {
+    padding-top: 24px;
+}
+
+.home-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin: 22px 0;
+}
+
+.home-pair section {
+    padding: 24px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: var(--panel);
+}
+
+.home-pair h2 {
+    margin-top: 0;
+}
+
+@media (max-width: 640px) {
+    .home-pair {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

@@ -22,6 +22,8 @@ All four scoped token sets (`:root`, `.product-page`, `.madegood-page`, `.guide-
 
 ## Header — `.site-nav`
 
+Every page’s header menu must begin with the same home link: `a.nav-home`, containing the leaf logo and the text “Blue Leaf Kobo” and pointing at the site root. Every footer navigation must begin with “Home”. On app, guide, support, and privacy pages, the home link is followed by “Apps” and then the page’s own links; on workshop pages and the apps hub, it is followed by “Services”, “Personal projects”, and “Apps”.
+
 Every page starts (inside `<main>`, or as the first child of the hero section — see below) with:
 
 ```html
@@ -110,3 +112,5 @@ Wakaba Loom is the marketing asset engine of record for this site — it has ove
 ## Known duplication
 
 The four independent token systems (`:root`, `.product-page`, `.madegood-page`, `.guide-page`) and the corresponding per-scope `.button-link`/`.product-footer` overrides work, but they mean an actual "change the whole site's accent colour" edit currently touches four places instead of one. `.bp` shows the leaner alternative: reuse the global tokens, override only `--accent`. Fully consolidating the other three into that pattern is a larger, riskier CSS refactor across many pages and is intentionally out of scope here — see the follow-up ticket for it if this becomes a priority.
+
+Deviate from the shared layout, type and colours only for a real reason: app brand colours on buttons, links and hero panels, and titles centred over photos or video.
